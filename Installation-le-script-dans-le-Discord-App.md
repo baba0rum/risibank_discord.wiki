@@ -1,4 +1,4 @@
-# Utilisation le script dans l'application de Discord (Windows pour le moment). 
+# Utilisation du plugin dans l'application Discord (Windows uniquement pour l'instant). 
 
 Tout d'abord, il faut posséder l'add-on BetterDiscord qui permet d'ajouter des plugins codés en JavaScript. Il va nous servir à installer par la suite le plugin pour avoir des stickers personnalisés et illimités en nombre.
 
