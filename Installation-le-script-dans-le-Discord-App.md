@@ -1,4 +1,4 @@
-# Utilisation du plugin dans l'application Discord (Windows uniquement pour l'instant). 
+# Utilisation du plugin dans l'application Discord sur Windows et MAC 🛑(pas sur Android et IOS) 🛑
 
 Tout d'abord, il faut posséder l'add-on BetterDiscord qui permet d'ajouter des plugins codés en JavaScript. Il va nous servir à installer par la suite le plugin pour avoir des stickers personnalisés et illimités en nombre.
 
@@ -6,11 +6,15 @@ Pour installer BetterDiscord, il faut se rendre ce lien : https://betterdiscord.
 
 ![](https://www.zupimages.net/up/20/06/vuhw.png)
 
-Ce lien vous redirige vers une page de GitHub pour télécharger BetterDiscord :  ![](https://zupimages.net/up/20/06/fdyh.png) _(je ne saurais pas vous aider pour l'installer sous Mac)_ 
+Ce lien vous redirige vers une page de GitHub pour télécharger BetterDiscord :  ![](https://zupimages.net/up/20/06/fdyh.png) 
+ 
+**Version Windows :** 
+Cliquer sur BandageBD_Windows.exe ou cliquer ce lien directement : [BetterDiscord ](https://github.com/rauenzi/BetterDiscordApp/releases/download/v1.0.0/BandagedBD_Windows.exe) 
 
-Cliquer sur BandageBD_Windows.exe ou cliquer ce lien directement : [BetterDiscord ](https://github.com/rauenzi/BetterDiscordApp/releases/download/v1.0.0/BandagedBD_Windows.exe)
+**Version Mac :**
+Cliquer sur BandageBD_Mac.zip ou cliquer ce lien directement : [BetterDiscord ](https://github.com/rauenzi/BetterDiscordApp/releases/download/v1.0.0/BandagedBD_Mac.zip) 
 
-Suivez la procédure de l'installation : 
+Suivez la procédure de l'installation est le même pour la version **MAC** : 
 
 1. ![](https://zupimages.net/up/20/06/l1bx.png)
 
