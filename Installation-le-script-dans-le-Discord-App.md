@@ -15,3 +15,20 @@ Suivez la procédure de l'installation :
 1. ![](https://zupimages.net/up/20/06/l1bx.png)
 
 2. ![](https://zupimages.net/up/20/06/deq4.png)
+
+Une fois la procédure de l'installation s'est déroulé avec succès, rassurez-vous que dans le discord App, vous avez bien BetterDiscord installé : 
+
+1. ![](https://zupimages.net/up/20/06/wo3r.png)
+
+2. ![](https://zupimages.net/up/20/06/uv5j.png)
+
+
+Maintenant, pour ajouter le script, il faut cliquer dans Bandaged BD --> Plugins puis cliquer ce bouton pour ouvrir le dossier : ![](https://zupimages.net/up/20/06/a3ke.png) 
+
+Ensuite, pour créer un fichier de script, il faut : Clique droite, nouveau , Docuemnt Text , remplacer de `Nouveau document texte.txt` par `ListRisitas.plugin.js` , je vous conseille fortement de respecter le format : Nom.plugin.js  et appuie entrer. 
+
+Pour ajouter le script, ouvrir le bloc note puis Copier le script dispo [Ici](https://github.com/baba0rum/risibank_discord/blob/master/ListRisitas.plugin.js) et coller dans le dossier que j'ai cité ci-dessus. 
+
+Si le message vert est affiché : ![](https://zupimages.net/up/20/06/d0t6.png), c'est le script est bien installé et fonctionnel.  
+
+Décidace à Bimmer qui se vante son Nitro payant ![](https://risibank.fr/cache/stickers/d902/90215-full.png)
