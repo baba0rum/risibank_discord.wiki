@@ -31,7 +31,7 @@ Maintenant, pour ajouter le plugin, il faut cliquer dans Bandaged BD --> Plugins
 
 Ensuite, pour créer un nouveau plugin, il faut : **Clique droit** > **Nouveau...** > **Document Texte** puis renommer `Nouveau document texte.txt` en `ListRisitas.plugin.js`. Il est indispensable de respecter le format : **Nom.plugin.js** pour que le plugin soit reconnu par BetterDiscord.
 
-Pour ajouter le plugin, ouvrir le fichier précédemment créé avec le Bloc-Notes (ou bien avec Notepad++ qui est, sans faire de pub, beaucoup mieux) puis copier le script dispo [Ici](https://github.com/baba0rum/risibank_discord/blob/master/ListRisitas.plugin.js) et le coller dans le Bloc-Notes. Enregistrer et fermer le Bloc-Notes.
+Pour ajouter le plugin, ouvrir le fichier précédemment créé avec le Bloc-Notes (ou bien avec Notepad++ qui est, sans faire de pub, beaucoup mieux) puis copier le script dispo [Ici](https://raw.githubusercontent.com/baba0rum/risibank_discord/master/ListRisitas.plugin.js) et le coller dans le Bloc-Notes. Enregistrer et fermer le Bloc-Notes.
 
 Si le message vert est affiché : ![](https://zupimages.net/up/20/06/d0t6.png), c'est que le plugin est bien installé et fonctionnel.  
 
