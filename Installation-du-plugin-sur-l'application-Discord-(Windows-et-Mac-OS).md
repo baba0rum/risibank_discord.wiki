@@ -14,13 +14,13 @@ Cliquer sur BandageBD_Windows.exe ou cliquer ce lien directement : [BetterDiscor
 **Version Mac :**
 Cliquer sur BandageBD_Mac.zip ou cliquer ce lien directement : [BetterDiscord ](https://github.com/rauenzi/BetterDiscordApp/releases/download/v1.0.0/BandagedBD_Mac.zip) 
 
-Suivez la procédure de l'installation est le même pour la version **MAC** : 
+Suivez la procédure d'installation (NB : la procédure sur **MAC** est sensiblement la même) : 
 
 1. ![](https://zupimages.net/up/20/06/l1bx.png)
 
 2. ![](https://zupimages.net/up/20/06/deq4.png)
 
-Une fois la procédure d'installation déroulée avec succès, assurez-vous que dans le Discord App, vous avez bien l'add-on BetterDiscord d'installé : 
+Une fois la procédure d'installation déroulée avec succès, assurez-vous que vous ayez bien l'add-on BetterDiscord d'installé sur votre application Discord : 
 
 1. ![](https://zupimages.net/up/20/06/wo3r.png)
 
