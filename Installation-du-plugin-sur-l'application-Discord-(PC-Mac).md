@@ -1,4 +1,4 @@
-# Utilisation du plugin dans l'application Discord sur Windows et MAC 🛑(pas sur Android et IOS) 🛑
+# Utilisation du plugin dans l'application Discord sur Windows et MAC 🛑(pas sur Android et iOS) 🛑
 
 Tout d'abord, il faut posséder l'add-on BetterDiscord qui permet d'ajouter des plugins codés en JavaScript. Il va nous servir à installer par la suite le plugin pour avoir des stickers personnalisés et illimités en nombre.
 
